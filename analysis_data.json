@@ -1,0 +1,95 @@
+{
+  "video_info": {
+    "path": "/var/folders/3_/56m3n7tj0pq8pyc348p4qckh0000gn/T/tmpt50jmpx5.mp4",
+    "fps": 26.0,
+    "total_frames": 13,
+    "resolution": [
+      960,
+      544
+    ]
+  },
+  "summary": {
+    "frames_analyzed": 13,
+    "total_passes": 0
+  },
+  "frame_data": [
+    {
+      "frame": 0,
+      "players": 0,
+      "team_0_count": 0,
+      "team_1_count": 0
+    },
+    {
+      "frame": 1,
+      "players": 0,
+      "team_0_count": 0,
+      "team_1_count": 0
+    },
+    {
+      "frame": 2,
+      "players": 19,
+      "team_0_count": 2,
+      "team_1_count": 17
+    },
+    {
+      "frame": 3,
+      "players": 19,
+      "team_0_count": 2,
+      "team_1_count": 17
+    },
+    {
+      "frame": 4,
+      "players": 19,
+      "team_0_count": 2,
+      "team_1_count": 17
+    },
+    {
+      "frame": 5,
+      "players": 20,
+      "team_0_count": 3,
+      "team_1_count": 17
+    },
+    {
+      "frame": 6,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    },
+    {
+      "frame": 7,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    },
+    {
+      "frame": 8,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    },
+    {
+      "frame": 9,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    },
+    {
+      "frame": 10,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    },
+    {
+      "frame": 11,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    },
+    {
+      "frame": 12,
+      "players": 21,
+      "team_0_count": 3,
+      "team_1_count": 18
+    }
+  ]
+}

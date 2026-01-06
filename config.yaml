@@ -1,0 +1,145 @@
+# Football Tactical Analysis System - Configuration
+
+# Model Paths & Detection
+detection:
+  model_name: "yolov8x.pt"  # Options: yolov8x.pt, yolov11x.pt
+  device: "cuda"  # cuda or cpu
+  confidence_threshold: 0.4
+  iou_threshold: 0.5
+  classes:
+    player: 0
+    referee: 1
+    ball: 32
+  batch_size: 1
+
+# Multi-Object Tracking
+tracking:
+  tracker_type: "deepsort"  # Options: deepsort, bytetrack, strongsort
+  max_age: 30
+  min_hits: 3
+  iou_threshold: 0.3
+  max_dist: 0.2
+  n_init: 3
+
+# Team Classification
+team_classification:
+  method: "kmeans"  # Options: kmeans, color_threshold
+  n_clusters: 2
+  color_space: "hsv"  # Options: hsv, rgb, lab
+  referee_filter: true
+  min_samples_for_classification: 5
+
+# Ball Tracking
+ball_tracking:
+  use_kalman_filter: true
+  max_lost_frames: 15
+  possession_distance_threshold: 3.0  # meters on pitch
+  trajectory_history_length: 30
+
+# Homography & Pitch Coordinates
+homography:
+  pitch_length: 105.0  # meters
+  pitch_width: 68.0  # meters
+  calibration_points: 4  # Minimum 4, recommended 6-8
+  auto_detect_pitch: false  # Use AI pitch detection (future)
+  save_calibration: true
+  calibration_file: "homography_matrix.npy"
+
+# Formation Analysis
+formation:
+  n_lines: 3  # defenders, midfielders, attackers
+  clustering_method: "kmeans"
+  position_smoothing: 5  # frames
+  known_formations:
+    - "4-4-2"
+    - "4-3-3"
+    - "3-5-2"
+    - "4-2-3-1"
+    - "3-4-3"
+    - "5-3-2"
+
+# Pass Detection
+pass_detection:
+  max_pass_distance: 40.0  # meters
+  min_pass_distance: 3.0
+  ball_speed_threshold: 2.0  # m/s
+  reception_radius: 2.5  # meters
+  max_pass_duration: 90  # frames (~3 seconds at 30fps)
+
+# Space Control (Voronoi)
+space_control:
+  enable_voronoi: true
+  pitch_margin: 5.0  # meters beyond pitch boundaries
+  zone_divisions: 9  # 3x3 grid for overload detection
+
+# Advanced Metrics
+advanced_metrics:
+  calculate_pressure: true
+  pressure_radius: 15.0  # meters
+  line_breaking_threshold: 5.0  # meters forward progression
+  sprint_speed_threshold: 7.0  # m/s
+  high_press_zone: 35.0  # meters from opponent goal
+
+# Player Roles
+player_roles:
+  auto_assign: true
+  position_zones:
+    goalkeeper: [0, 10]  # x-coordinate range
+    defender: [10, 35]
+    midfielder: [35, 70]
+    attacker: [70, 105]
+  update_frequency: 300  # frames (~10s at 30fps)
+
+# Visualization
+visualization:
+  team_colors:
+    team_0: [255, 0, 0]  # Red (BGR)
+    team_1: [0, 0, 255]  # Blue (BGR)
+  referee_color: [255, 255, 0]  # Cyan (BGR)
+  ball_color: [0, 255, 255]  # Yellow (BGR)
+  
+  overlay_opacity: 0.6
+  bbox_thickness: 2
+  text_font: 0  # cv2.FONT_HERSHEY_SIMPLEX
+  text_scale: 0.6
+  text_thickness: 2
+  
+  show_player_ids: true
+  show_player_roles: true
+  show_formation_lines: true
+  show_pass_arrows: true
+  show_space_control: true
+  show_pressure_heatmap: false  # Can be heavy on performance
+  
+  tactical_map:
+    enabled: true
+    position: "bottom_right"  # Options: bottom_right, bottom_left, top_right, top_left
+    width: 320
+    height: 210
+    opacity: 0.85
+    margin: 20
+
+# Output Settings
+output:
+  video_codec: "mp4v"
+  video_fps: 30
+  video_quality: 95
+  export_json: true
+  export_csv: true
+  export_pdf_report: true
+  save_frames: false  # Save individual frames
+
+# Performance
+performance:
+  use_gpu: true
+  num_threads: 4
+  frame_skip: 0  # Process every Nth frame (0 = all frames)
+  resize_input: false
+  target_resolution: [1920, 1080]
+  enable_profiling: false
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  save_to_file: true
+  log_file: "analysis.log"

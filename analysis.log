@@ -1,0 +1,65 @@
+2026-01-06 13:00:50,951 - utils.utils - INFO - Initializing Tactical Analysis Pipeline for /path/to/annotated_1754930729.mp4
+2026-01-06 13:00:50,951 - core.detection - WARNING - CUDA not available, falling back to CPU
+2026-01-06 13:00:50,951 - core.detection - INFO - Loading YOLO model: yolov8x.pt on cpu
+2026-01-06 13:00:51,128 - core.detection - INFO - YOLO model loaded successfully
+2026-01-06 13:00:51,241 - deep_sort_realtime.embedder.embedder_pytorch - INFO - MobileNetV2 Embedder for Deep Sort initialised
+2026-01-06 13:00:51,241 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - gpu enabled: False
+2026-01-06 13:00:51,241 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - half precision: False
+2026-01-06 13:00:51,241 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - max batch size: 16
+2026-01-06 13:00:51,241 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - expects BGR: True
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - DeepSort Tracker initialised
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - max age: 30
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - appearance threshold: 0.2
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - nms threshold: 0.3
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - max num of appearance features: 100
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - overriding track class : No
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - today given : No
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - in-build embedder : Yes
+2026-01-06 13:00:51,342 - deep_sort_realtime.deepsort_tracker - INFO - - polygon detections : No
+2026-01-06 13:00:51,342 - core.tracking - INFO - DeepSORT tracker initialized
+2026-01-06 13:00:51,355 - core.tracking - INFO - Ball tracker initialized
+2026-01-06 13:00:51,355 - core.team_classification - INFO - Team classifier initialized
+2026-01-06 13:00:51,355 - tactical.homography - INFO - Homography transformer initialized
+2026-01-06 13:00:51,355 - tactical.formation_analysis - INFO - Formation analyzer initialized
+2026-01-06 13:00:51,355 - tactical.pass_detection - INFO - Pass detector initialized
+2026-01-06 13:00:51,355 - tactical.space_control - INFO - Space control analyzer initialized
+2026-01-06 13:00:51,355 - advanced.metrics - INFO - Advanced metrics initialized
+2026-01-06 13:00:51,355 - visualization.overlay_renderer - INFO - Overlay renderer initialized
+2026-01-06 13:00:51,358 - visualization.tactical_map - INFO - Tactical map initialized
+2026-01-06 13:01:24,138 - utils.utils - INFO - Initializing Tactical Analysis Pipeline for /Users/a.joneswilliam/sri.html/outputs/annotated_1754930729.mp4
+2026-01-06 13:01:24,138 - core.detection - WARNING - CUDA not available, falling back to CPU
+2026-01-06 13:01:24,138 - core.detection - INFO - Loading YOLO model: yolov8x.pt on cpu
+2026-01-06 13:01:24,326 - core.detection - INFO - YOLO model loaded successfully
+2026-01-06 13:01:24,424 - deep_sort_realtime.embedder.embedder_pytorch - INFO - MobileNetV2 Embedder for Deep Sort initialised
+2026-01-06 13:01:24,424 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - gpu enabled: False
+2026-01-06 13:01:24,424 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - half precision: False
+2026-01-06 13:01:24,424 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - max batch size: 16
+2026-01-06 13:01:24,424 - deep_sort_realtime.embedder.embedder_pytorch - INFO - - expects BGR: True
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - DeepSort Tracker initialised
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - max age: 30
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - appearance threshold: 0.2
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - nms threshold: 0.3
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - max num of appearance features: 100
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - overriding track class : No
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - today given : No
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - in-build embedder : Yes
+2026-01-06 13:01:24,490 - deep_sort_realtime.deepsort_tracker - INFO - - polygon detections : No
+2026-01-06 13:01:24,490 - core.tracking - INFO - DeepSORT tracker initialized
+2026-01-06 13:01:24,498 - core.tracking - INFO - Ball tracker initialized
+2026-01-06 13:01:24,498 - core.team_classification - INFO - Team classifier initialized
+2026-01-06 13:01:24,498 - tactical.homography - INFO - Homography transformer initialized
+2026-01-06 13:01:24,498 - tactical.formation_analysis - INFO - Formation analyzer initialized
+2026-01-06 13:01:24,498 - tactical.pass_detection - INFO - Pass detector initialized
+2026-01-06 13:01:24,498 - tactical.space_control - INFO - Space control analyzer initialized
+2026-01-06 13:01:24,498 - advanced.metrics - INFO - Advanced metrics initialized
+2026-01-06 13:01:24,498 - visualization.overlay_renderer - INFO - Overlay renderer initialized
+2026-01-06 13:01:24,500 - visualization.tactical_map - INFO - Tactical map initialized
+2026-01-06 13:01:24,532 - utils.utils - INFO - Video: 960x544 @ 26.0 fps, 13 frames
+2026-01-06 13:01:24,533 - utils.utils - INFO - Pipeline initialization complete
+2026-01-06 13:01:24,533 - utils.utils - INFO - Starting video processing
+2026-01-06 13:01:24,533 - utils.utils - WARNING - Homography not calibrated - some features will be limited
+2026-01-06 13:01:24,533 - utils.utils - INFO - Run calibrate_homography() first for full functionality
+2026-01-06 13:01:50,468 - utils.utils - WARNING - Could not read frame 13
+2026-01-06 13:01:50,471 - utils.utils - INFO - Processing complete. Output saved to outputs/videos/tactical_analysis.mp4
+2026-01-06 13:01:50,471 - utils.utils - INFO - Data exported to analysis_data.json
+2026-01-06 13:01:50,486 - utils.utils - INFO - Data exported to analysis_data.csv

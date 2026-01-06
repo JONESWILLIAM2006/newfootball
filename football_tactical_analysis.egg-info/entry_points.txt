@@ -1,0 +1,2 @@
+[console_scripts]
+football-analysis = main_pipeline:main
